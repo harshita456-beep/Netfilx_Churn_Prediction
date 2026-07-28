@@ -97,7 +97,6 @@ if st.button("Predict Churn"):
         "last_login_days": [last_login_days],
         "region": [region],
         "device": [device],
-        "monthly_fee": [monthly_fee],
         "payment_method": [payment_method],
         "number_of_profiles": [number_of_profiles],
         "avg_watch_time_per_day": [avg_watch_time_per_day],
